@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poll</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+    <input type="hidden" id="startDeadline" value="2025-01-28T01:00">
+    <input type="hidden" id="endDeadline" value="2025-02-01T23:59">
+
+    <div class="center" id="surveyForm">
+    <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value=66b6047f-060b-4b29-b35f-1f0fb8546de0>
+
+        <h1>POLL</h1>
+        <div class="details">
+            <label>School Name</label> <br>
+            <input type="text" name="School" id="sname"><br><br>
+            <label>Student Name</label>
+            <div class="between">
+                <input type="text" name="stuname" placeholder="First Name" class="height">
+                <input type="text" name="stuname" placeholder="Last Name" class="height" id="widthbw">
+            </div>
+            <br><br>
+            <label>Date</label> <br>
+            <input type="date" class="height" id="space"> <br><br>
+            <label>How long have you been a student here?</label><br><br>
+            <select>
+                <option value="Please Select">Please Select</option>
+                <option value="Less than Months">Less than Months</option>
+                <option value="1-6 Months">1-6 Months</option>
+                <option value="6 Months to 1 Year">6 Months to 1 Year</option>
+                <option value="More Than 1 Year">More Than 1 Year</option>
+                <option value="1-3 Years">1-3 Years</option>
+                <option value="More Than 3 Years">More Than 3 Years</option>
+            </select>
+            <hr>
+
+            <h4 class="heading">Please rate the following aspect of your education.</h4>
+            <p>How often do you participate in elections?</p>
+            <input type="radio" name="Every" class="size">&nbsp<label>Every election</label> <br><br>
+            <input type="radio" name="Most" class="size">&nbsp<label>Most Elections</label> <br><br>
+            <input type="radio" name="Occasionally" class="size">&nbsp<label>Occasionally</label> <br><br>
+            <input type="radio" name="Rarely" class="size">&nbsp<label>Rarely</label> <br><br>
+            <input type="radio" name="Never" class="size">&nbsp<label>Never</label> <br> <br><br>
+            
+            <p>What is the most important factor influencing your vote?</p>
+            <input type="radio" name="Candidate’s" class="size">&nbsp<label>Candidate’s policies</label> <br><br>
+            <input type="radio" name="Political" class="size">&nbsp<label>Political party affiliation</label> <br><br>
+            <input type="radio" name="Personal" class="size">&nbsp<label>Personal values and beliefs</label> <br><br>
+            <input type="radio" name="Endorsements" class="size">&nbsp<label>Endorsements from trusted figures</label> <br><br>
+            <input type="radio" name="Media" class="size">&nbsp<label>Media coverage</label> <br> <br><br>
+            
+            <p>What voting method do you prefer?</p>
+            <input type="radio" name="In-person" class="size">&nbsp<label>In-person on Election Day</label> <br><br>
+            <input type="radio" name="Early" class="size">&nbsp<label>Early in-person voting</label> <br><br>
+            <input type="radio" name="Mail-in/Absentee" class="size">&nbsp<label>Mail-in/Absentee ballot</label> <br><br>
+            <input type="radio" name="Online" class="size">&nbsp<label>Online voting (if available)</label> <br><br>
+            <input type="radio" name="don’t" class="size">&nbsp<label>I don’t vote</label> <br> <br><br>
+
+            <p>What is the biggest barrier to voting for you?</p>
+            <input type="radio" name="Lack" class="size">&nbsp<label>Lack of time or scheduling conflicts</label> <br><br>
+            <input type="radio" name="Difficulty" class="size">&nbsp<label>Difficulty accessing polling places</label> <br><br>
+            <input type="radio" name="information" class="size">&nbsp<label>Lack of information on candidates/issues</label> <br><br>
+            <input type="radio" name="Not" class="size">&nbsp<label>Not feeling like my vote matters</label> <br><br>
+            <input type="radio" name="No" class="size">&nbsp<label>No barriers, I always vote</label> <br> <br><br>
+
+            <p>Should voting be mandatory for all eligible citizens?</p>
+            <input type="radio" name="Yes" class="size">&nbsp<label>Yes, it ensures higher participation</label> <br><br>
+            <input type="radio" name="No" class="size">&nbsp<label>No, voting should be a personal choice</label> <br><br>
+            <input type="radio" name="Only" class="size">&nbsp<label>Only for major national elections</label> <br><br>
+            <input type="radio" name="Not" class="size">&nbsp<label>Not sure</label> <br><br>
+            <hr>
+            <div class="button-container">
+                <button type="button" class="back-button" onclick="location.href='index.html'">Back</button>
+                <button class="submit-button">Submit</button>
+            </div>
+        </div>
+    </form>
+    </div>
+
+    <div id="surveyClosedMessage" class="hidden">
+        <h2>Survey Closed</h2>
+        <p>Sorry, this survey is no longer accepting responses.</p>
+        <button id="homeButton" onclick="goHome()">Home</button>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            let startDeadline = new Date(document.getElementById("startDeadline").value);
+            let endDeadline = new Date(document.getElementById("endDeadline").value);
+            let now = new Date();
+            
+            if (now < startDeadline || now > endDeadline) {
+                document.getElementById("surveyForm").style.display = "none";
+                document.getElementById("surveyClosedMessage").classList.remove("hidden");
+            }
+        });
+        function goHome() {
+        window.location.href = "index.html"; 
+    }
+    </script>
+</body>
+</html>

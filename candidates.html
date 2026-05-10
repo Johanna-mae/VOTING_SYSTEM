@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="with=device-width, initial-scale=1.0">
+    <title>Schedule</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="images/logo2.png"></a>
+        <div class="nav-links" id="navLinks">
+            <i class="fas fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="apply.html">ABOUT US</a></li>
+                <li><a href="candidates.html">SCHEDULE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">FORM</a>
+                    <ul class="dropdown-content">
+                        <li><a href="survey.html">Survey</a></li>
+                        <li><a href="poll.html">Poll</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        <i class="fas fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>Schedule</h1>
+    </section>
+
+<!------- Schedule ------>
+<section id="schedule">
+    <table>
+        <thead>
+            <tr>
+                <th>Form</th>
+                <th>Voting Deadline</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Survey</td>
+                <td>January 27,2025 7:00AM-10:00AM</td>
+            </tr>
+            <tr>
+                <td>Poll</td>
+                <td>January 27,2025 7:00AM-10:00AM</td>
+            </tr>
+        </tbody>
+    </table>
+    <p class="note">Note: Once you have voted, you cannot vote again.</p>
+</section>
+
+
+<!------- Footer -------->
+
+<section class="footer">
+    <p>Empowering decisions, one vote at a time—our team is dedicated to building a fair,<br>
+        transparent, and seamless voting experience for all.</p>
+        <div class="icons">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+        <p><i class="far fa-copyright"></i> 2025 KEMERUT, All rights reserved.</p>
+
+</section>
+
+
+
+
+
+
+<!--------JavaScript for Toggle Menu------->
+<script>
+
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>

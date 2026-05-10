@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="with=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="images/logo2.png"></a>
+        <div class="nav-links" id="navLinks">
+            <i class="fas fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">ABOUT US</a></li>
+                <li><a href="candidates.html">SCHEDULE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">FORM</a>
+                    <ul class="dropdown-content">
+                        <li><a href="survey.html">Survey</a></li>
+                        <li><a href="poll.html">Poll</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        <i class="fas fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>About Us</h1>
+    </section>
+
+
+<!------ Apply -------->
+
+</section>
+<section class="CANDIDATES">
+    <h1>The Creators of Votera</h1>
+    <p>Votera wouldn't be possible without the dedicated team behind it, who strive to create a platform that amplifies voices, gathers meaningful insights, and drives positive change. .</p>
+
+    <div class="row">
+        <div class="CANDIDATES-col">
+            <h3>Bayani, Khane</h3>
+            <p>Must be a natural-born Filipino citizen<br>
+            Has prior leadership experience</p>
+        </div>
+        <div class="CANDIDATES-col">
+            <h3>Tasis, Ferllyn</h3>
+            <p>Must be a natural-born Filipino citizen<br>
+            Must have an experience with working with others</p>
+        </div>
+        <div class="CANDIDATES-col">
+            <h3>Tomadong, Johanna</h3>
+            <p>A dedicated individual who strives to have the best and effective team in the world.</p>
+        </div>
+    </div>
+</section>
+
+
+<!------- Apply -------->
+
+<section class="results">
+    <h1>MISSION</h1>
+    <p>Votera aims to empower individuals by providing a seamless and reliable platform for gathering opinions, fostering <br>informed decision-making, and amplifying diverse voices to drive meaningful change.</p>
+</section>
+
+<section class="results">
+    <h1>VISION</h1>
+    <p>To be the leading survey and voting platform that bridges communities, organizations, and policymakers, ensuring <br>that every voice matters and contributes to a more inclusive and data-driven future.</p>
+</section>
+
+
+
+<!------- Footer -------->
+
+<section class="footer">
+    <h4>Kemerut</h4>
+    <p>Empowering decisions, one vote at a time—our team is dedicated to building a fair,<br>
+        transparent, and seamless voting experience for all.</p>
+        <div class="icons">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+        <p><i class="far fa-copyright"></i> 2025 KEMERUT, All rights reserved.</p>
+
+</section>
+
+
+
+
+
+
+<!--------JavaScript for Toggle Menu------->
+<script>
+
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>
